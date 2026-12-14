@@ -1,0 +1,29 @@
+{
+  "name": "pin-generator",
+  "displayName": "Pin Generator",
+  "version": "1.0.0",
+  "description": "Social media marketing, content creation, automation and scheduling. Turn your website, blog or store into on-brand posts for Instagram, Facebook, LinkedIn, X and Pinterest, then schedule them or run them on autopilot.",
+  "author": {
+    "name": "Pin Generator",
+    "email": "info@pingenerator.com",
+    "url": "https://pingenerator.com"
+  },
+  "homepage": "https://pingenerator.com/mcp",
+  "privacyPolicyUrl": "https://pingenerator.com/privacy-policy",
+  "repository": "https://github.com/MrOli3000/pingenerator-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media marketing",
+    "content creation",
+    "social media scheduling",
+    "marketing automation",
+    "social media posts",
+    "ai content",
+    "instagram",
+    "facebook",
+    "linkedin",
+    "x",
+    "pinterest"
+  ],
+  "icon": "./assets/logo.png"
+}

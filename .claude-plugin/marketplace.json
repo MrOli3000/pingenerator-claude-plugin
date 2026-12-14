@@ -1,0 +1,11 @@
+{
+  "name": "pingenerator",
+  "description": "Pin Generator's plugin for social media marketing, content creation, automation and scheduling.",
+  "owner": {
+    "name": "Pin Generator",
+    "email": "info@pingenerator.com"
+  },
+  "plugins": [
+    { "name": "pin-generator", "source": "./" }
+  ]
+}
