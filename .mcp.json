@@ -2,7 +2,7 @@
   "mcpServers": {
     "pin-generator": {
       "type": "http",
-      "url": "https://mcp.pingenerator.com/mcp"
+      "url": "https://mcp.pingenerator.com/claude"
     }
   }
 }

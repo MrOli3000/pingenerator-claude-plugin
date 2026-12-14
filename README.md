@@ -1,13 +1,12 @@
 # Pin Generator for Claude
 
-Social media marketing, content creation, automation and scheduling in Claude. Turn your website, blog or store into on-brand posts for Instagram, Facebook, LinkedIn, X and Pinterest, then schedule them to your connected accounts or set up recurring automations.
+Social media marketing, content creation, automation and scheduling in Claude. Turn your website, blog or store into posts for Instagram, Facebook, LinkedIn, X and Pinterest, then schedule them to your connected accounts.
 
 ## What you can do
 
 - Create posts from a blog post, page or product, with copy written for each platform
-- Choose fully AI-designed images in your brand style, editable templates or text-only posts
-- Set up automations that keep creating and scheduling fresh posts from your website or store
-- See what's scheduled across all your accounts and how many credits you have left
+- Use editable templates with your real photos, post your own images, or write text-only posts for X, Facebook and LinkedIn
+- See what's scheduled across all your accounts, your automations, and how many credits you have left
 
 Nothing is made, posted or charged until you approve it on Pin Generator.
 
@@ -21,7 +20,7 @@ Nothing is made, posted or charged until you approve it on Pin Generator.
    /plugin install pin-generator@pingenerator
    ```
 
-   On claude.ai or Claude Desktop you can instead add `https://mcp.pingenerator.com/mcp` as a custom connector under **Customize → Connectors**.
+   On claude.ai or Claude Desktop you can instead add `https://mcp.pingenerator.com/claude` as a custom connector under **Customize → Connectors**.
 
 3. When Claude first uses Pin Generator, log in and approve the connection.
 
@@ -29,8 +28,9 @@ You can disconnect Claude at any time under **Connected AI apps** on your Pin Ge
 
 ## Example prompts
 
-- "Create social posts for my latest blog post."
-- "Set up weekly Instagram posts from my store's products."
+- "Make Pinterest template pins for my latest blog post, using the photos from the post."
+- "Turn my three newest store products into Instagram posts."
+- "Write three LinkedIn posts about our new feature."
 - "What do I have scheduled this week?"
 
 ## Support
