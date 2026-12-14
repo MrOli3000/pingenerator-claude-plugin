@@ -17,8 +17,11 @@ Nothing is made, posted or charged until you approve it on Pin Generator.
 2. Install this plugin. In Claude Code:
 
    ```
-   /plugin install pin-generator --marketplace MrOli3000/pingenerator-claude-plugin
+   /plugin marketplace add MrOli3000/pingenerator-claude-plugin
+   /plugin install pin-generator@pingenerator
    ```
+
+   On claude.ai or Claude Desktop you can instead add `https://mcp.pingenerator.com/mcp` as a custom connector under **Customize → Connectors**.
 
 3. When Claude first uses Pin Generator, log in and approve the connection.
 
