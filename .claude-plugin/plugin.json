@@ -25,5 +25,5 @@
     "x",
     "pinterest"
   ],
-  "icon": "./assets/logo.png"
+  "icon": "./.claude-plugin/icon.png"
 }
